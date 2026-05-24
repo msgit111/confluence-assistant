@@ -1,0 +1,13 @@
+requests
+python-dotenv
+azure-identity
+azure-search-documents
+langchain
+faiss-cpu
+langchain-community
+openai
+tiktoken
+langchain-openai
+flask
+markdown
+gunicorn
